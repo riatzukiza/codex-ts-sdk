@@ -47,3 +47,5 @@ codex-cli.exe
 tmp/
 .playwright-mcp/
 monitoring-data.json
+
+.nx/
