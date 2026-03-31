@@ -1,49 +1,27 @@
-# Node
-spec/
-AGENTS.md
-node_modules/
-.npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-*.log
-
-# Build artefacts
+# Build artifacts
 dist/
-coverage/
-coverage_full.txt
-.vitest/
-*.node
-native/prebuilt/
-
-# Native codex-napi - ignore everything except source files
-native/codex-napi/*
-!native/codex-napi/Cargo.toml
-!native/codex-napi/Cargo.lock
-!native/codex-napi/build.rs
-!native/codex-napi/index.js
-!native/codex-napi/index.d.ts
-!native/codex-napi/src/
-native/codex-napi/target/
-
-# Native binaries & artifacts
-codex-cli
-codex-cli.exe
-*.dylib
-*.dll
-*.so
-
-# TypeScript
+build/
+lib/
 *.tsbuildinfo
 
-# Environment and temp files
+# Dependencies 
+node_modules/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Environment files
 .env
-.env.*
-!.env.example
-.DS_Store
-.idea/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
 .vscode/
-tmp/
-.playwright-mcp/
-monitoring-data.json
+.idea/
+*.swp
+*.swo
+*~
+
